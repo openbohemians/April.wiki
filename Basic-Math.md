@@ -31,7 +31,14 @@
 ## Division
 
 ```apl
-2 ÷ 3
+6 / 2
+= 3
+
+2 \ 6
+= 3
+
+2 ÷ 6
+= 3
 ```
 
 ## Power
@@ -58,14 +65,12 @@
 -8 | 
 ```
 
-## Maximum
+## Maximum & Minimum 
 
 ```apl
 2 _ 3
 = 3
 ```
-
-## Minimum
 
 ```
 2 _ 3
