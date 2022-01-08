@@ -75,4 +75,15 @@
 ```
 2 _ 3
 = 2
+```
 
+## Riunding
+
+Floor / Ceiling
+
+Add second argument and round down the perversion of that argument ?
+
+```
+2.1 .: 1
+= 2
+```
