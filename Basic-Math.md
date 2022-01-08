@@ -81,9 +81,15 @@
 
 Floor / Ceiling
 
-Add second argument and round down the perversion of that argument ?
+Round down the precision of the argument.
 
 ```
-2.1 .: 1
+2.15 .: 1
 = 2
+
+2.15 .: -1
+2.1
+
+2.65 .: 1 0.5
+= 3
 ```
